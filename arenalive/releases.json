@@ -3,8 +3,8 @@
   "packageName": "com.arenalive.app",
   "releases": [
     {
-      "versionName": "1.5.3",
-      "versionCode": 53,
+      "versionName": "1.5.4",
+      "versionCode": 54,
       "minSdk": 24,
       "releaseDate": "2026-12-03",
       "changelog": "Welcome to ArenaLive!",
@@ -16,9 +16,9 @@
         "sq": "Mirë se vini në ArenaLive! Ky përditësim sjell performancë më të mirë dhe një përvojë më të këndshme shikimi.",
         "mk": "Добредојдовте во ArenaLive! Ова ажурирање носи подобри перформанси и подобро искуство при гледање."
       },
-      "apkUrl": "https://raw.githubusercontent.com/zerox377dev/ZeroxMarket/main/arenalive/releases/ArenaLive54.apk",
-      "shortApkUrl": "https://tinyurl.com/bdz5utvp",
-      "apkSizeBytes": 9282803
+      "apkUrl": "https://raw.githubusercontent.com/zerox377dev/ZeroxMarket/main/arenalive/releases/ArenaLive55.apk",
+      "shortApkUrl": "https://tinyurl.com/3pa5yuyt",
+      "apkSizeBytes": 9282811
     }
   ]
 }
