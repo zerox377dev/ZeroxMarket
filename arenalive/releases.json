@@ -3,10 +3,10 @@
   "packageName": "com.arenalive.app",
   "releases": [
     {
-      "versionName": "1.6.1",
-      "versionCode": 61,
+      "versionName": "1.6.2",
+      "versionCode": 62,
       "minSdk": 24,
-      "releaseDate": "2026-12-13",
+      "releaseDate": "2026-12-14",
       "changelog": "Welcome to ArenaLive!",
       "changelogV2": {
         "en": "Welcome to ArenaLive! This update brings better performance and an improved viewing experience.",
